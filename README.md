@@ -25,6 +25,7 @@ Full or lightweight VMs provide the strongest isolation boundary and are the mos
 - [Daytona](https://daytona.io) - Secure infrastructure for running AI-generated code in cloud environments
 - [Modal](https://modal.com) - Serverless platform with ephemeral environments for running untrusted code at scale
 - [Tenki Sandbox](https://tenki.cloud/products/sandbox) - Disposable, hardware-isolated Linux VMs for AI agents with warm-start sessions, snapshot and fork, and multi-language SDKs
+- [AgentVMs](https://agentvms.com/?utm_source=awesome-agent-sandboxes-dloss&utm_medium=directory&utm_campaign=listing-kit) - A full cloud computer for each of your AI agents, with its own email address, its own web address and access for your team. Full Linux with root access, files kept between runs, stops when idle and wakes by email, web request or schedule. Early access, opens Jan 12.
 
 ---
 
