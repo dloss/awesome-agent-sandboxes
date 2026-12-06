@@ -25,6 +25,7 @@ Full or lightweight VMs provide the strongest isolation boundary and are the mos
 - [Daytona](https://daytona.io) - Secure infrastructure for running AI-generated code in cloud environments
 - [Modal](https://modal.com) - Serverless platform with ephemeral environments for running untrusted code at scale
 - [Tenki Sandbox](https://tenki.cloud/products/sandbox) - Disposable, hardware-isolated Linux VMs for AI agents with warm-start sessions, snapshot and fork, and multi-language SDKs
+- [Heaven](https://heaven.dev) - Persistent Linux VMs with root for AI agents, each with its own kernel and HTTPS address, sharing a pool's CPU and RAM, with memory snapshots and forks, credentials kept outside the VM, an MCP server and SDKs
 
 ---
 
