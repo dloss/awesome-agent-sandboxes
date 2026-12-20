@@ -48,6 +48,7 @@ OS-level isolation uses Linux namespaces, cgroups, or kernel-enforced policies; 
 Jails and namespace-based tools restrict syscalls, filesystem, and network access for individual processes with minimal overhead. Built on technologies like [Bubblewrap](https://github.com/containers/bubblewrap), [runjail](https://github.com/debfx/runjail), and [sydbox](https://gitlab.exherbo.org/sydbox/sydbox).
 
 - [Anthropic Sandbox Runtime](https://github.com/anthropic-experimental/sandbox-runtime) - Lightweight sandboxing tool enforcing filesystem and network restrictions on arbitrary processes without requiring a container
+- [FinShield (FinSAFE)](https://github.com/finogeeks/finsafe) - Proprietary sandbox launcher for AI agent processes using Windows AppContainer, macOS Seatbelt and Linux bubblewrap, with configured file and process permissions
 
 ---
 
