@@ -25,6 +25,7 @@ Full or lightweight VMs provide the strongest isolation boundary and are the mos
 - [Daytona](https://daytona.io) - Secure infrastructure for running AI-generated code in cloud environments
 - [Modal](https://modal.com) - Serverless platform with ephemeral environments for running untrusted code at scale
 - [Tenki Sandbox](https://tenki.cloud/products/sandbox) - Disposable, hardware-isolated Linux VMs for AI agents with warm-start sessions, snapshot and fork, and multi-language SDKs
+- [LibreSBX](https://github.com/lirazsiri/libresbx) - Local Microsandbox microVMs for coding agents with private Git copies and automatic fetching of agent commits for review
 
 ---
 
