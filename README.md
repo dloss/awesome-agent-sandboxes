@@ -70,9 +70,8 @@ WebAssembly provides strong sandboxing inside a language runtime and is useful w
 - [AgentVM](https://github.com/deepclause/agentvm) - Node.js library running WASM-based Alpine Linux in worker threads for shell execution
 - [amla-sandbox](https://github.com/amlalabs/amla-sandbox) - WASM sandbox with capability enforcement preventing shell escapes and unauthorized access
 - [CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud) - CNCF Incubating multi-tenant sandbox that runs WebAssembly components on Wasmtime with explicitly granted host interfaces, including on Kubernetes
-- [Cosmonic Control](https://cosmonic.com/control/) - Kubernetes-native WebAssembly platform that runs agents, tools and MCP servers as separately sandboxed components, with credential brokering, workload identity and egress denied by default (proprietary, built with CNCF wasmCloud, agent support experimental)
-- [Cosmonic Desktop](https://cosmonic.com/desktop/) - Desktop app that runs agents (Codex, Goose, Pi) and MCP servers as WebAssembly components with deny-all egress by default and model credentials brokered by the app (proprietary, built with CNCF wasmCloud, public beta)
-
+- [Cosmonic Control](https://cosmonic.com/control/) - Kubernetes-native WebAssembly platform that runs agents, tools, MCP servers, and applications as separately sandboxed components, with credential brokering, workload identity and egress denied by default
+- [Cosmonic Desktop](https://cosmonic.com/desktop/) - Desktop app for Windows, Linux, and Mac that runs agents (Codex, Goose, Pi), Tools, MCP servers, and applications as WebAssembly components with deny-all egress by default and model credentials brokered by the app
 ---
 
 ## Embedded Interpreters
