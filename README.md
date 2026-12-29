@@ -11,6 +11,7 @@ Where applicable, each section links to the base technologies (isolation engines
 Full or lightweight VMs provide the strongest isolation boundary and are the most common choice for running untrusted agent code at scale. Built on technologies like [Firecracker](https://github.com/firecracker-microvm/firecracker), [libkrun](https://github.com/containers/libkrun), and [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor).
 
 - [E2B](https://e2b.dev) - Cloud sandbox platform powered by Firecracker microVMs for enterprise AI agents to safely execute code
+- [ChronoVM](https://chronovm.com) - Hardware KVM microVM platform purpose-built for parallel AI agent swarms: ~2 ms live RAM+disk Merkle forks (including 4-vCPU / 8 GiB SMP), 50 ms host-side 3-way Merkle merge, zero-reboot live CPU/RAM vertical scaling (`virtio-balloon`), Tier 0 Wasm isolates, `$0/hr` HITL freeze, Open-Proof AnTT verification, and remote MCP server (`https://chronovm.com/mcp`).
 - [Sprites](https://sprites.dev) / [Fly.io Sprites](https://fly.io) - Ephemeral Linux VMs secured through Firecracker with checkpoint/restore capabilities
 - [Vercel Sandbox](https://github.com/vercel/sandbox) - Ephemeral compute service executing untrusted code in isolated Firecracker microVMs
 - [yolo-cage](https://github.com/borenstein/yolo-cage) - VM-based sandbox for AI coding agents that blocks secret exfiltration and prevents agents from merging their own PRs
